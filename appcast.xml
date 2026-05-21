@@ -6,6 +6,29 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.1.0</title>
+      <pubDate>Thu, 21 May 2026 12:18:56 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Mesaje de eroare mai clare:</strong> erorile primite de la serverul de semnare sunt acum traduse și explicate în funcție de operația care a eșuat, în locul textului tehnic brut.</li>
+  <li><strong>Fereastră de semnare mai largă:</strong> dialogul de semnare a fost lărgit pentru ca fluxul codului SMS să încapă confortabil.</li>
+  <li><strong>Dezinstalare completă:</strong> aplicația include acum un script <code>uninstall.command</code> care elimină complet AlfaSign — aplicația, agentul launchd și toate datele utilizatorului. Este disponibil și ca descărcare separată în pagina de versiuni.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Clearer error messages:</strong> errors returned by the signing server are now translated and explained in the context of the operation that failed, instead of raw technical text.</li>
+  <li><strong>Wider signing window:</strong> the signing dialog is wider so the SMS code flow fits comfortably.</li>
+  <li><strong>Full uninstaller:</strong> the app now bundles an <code>uninstall.command</code> script that completely removes AlfaSign — the app, the launchd agent, and all user data. It is also available as a separate download on the releases page.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.1.0/AlfaSign-1.1.0.zip" sparkle:edSignature="y1/6Semjugo/eJqAWrl9DDzWyIW+re7qNZYx9P8AppyD5r3bDxuwQ+jUhx4ZcNek51CqiVr3/jfoLAuU0MGPDA==" length="1527414" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.0.2</title>
       <pubDate>Thu, 21 May 2026 10:49:06 +0000</pubDate>
       <sparkle:version>3</sparkle:version>
@@ -29,6 +52,29 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.1.0</title>
+      <pubDate>Thu, 21 May 2026 12:18:56 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Mesaje de eroare mai clare:</strong> erorile primite de la serverul de semnare sunt acum traduse și explicate în funcție de operația care a eșuat, în locul textului tehnic brut.</li>
+  <li><strong>Fereastră de semnare mai largă:</strong> dialogul de semnare a fost lărgit pentru ca fluxul codului SMS să încapă confortabil.</li>
+  <li><strong>Dezinstalare completă:</strong> aplicația include acum un script <code>uninstall.command</code> care elimină complet AlfaSign — aplicația, agentul launchd și toate datele utilizatorului. Este disponibil și ca descărcare separată în pagina de versiuni.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Clearer error messages:</strong> errors returned by the signing server are now translated and explained in the context of the operation that failed, instead of raw technical text.</li>
+  <li><strong>Wider signing window:</strong> the signing dialog is wider so the SMS code flow fits comfortably.</li>
+  <li><strong>Full uninstaller:</strong> the app now bundles an <code>uninstall.command</code> script that completely removes AlfaSign — the app, the launchd agent, and all user data. It is also available as a separate download on the releases page.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.1.0/AlfaSign-1.1.0.zip" sparkle:edSignature="y1/6Semjugo/eJqAWrl9DDzWyIW+re7qNZYx9P8AppyD5r3bDxuwQ+jUhx4ZcNek51CqiVr3/jfoLAuU0MGPDA==" length="1527414" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.0.2</title>
       <pubDate>Thu, 21 May 2026 10:49:06 +0000</pubDate>
