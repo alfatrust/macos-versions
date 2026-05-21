@@ -5,6 +5,17 @@
   Do NOT edit <item> entries by hand. ./release.sh builds, notarizes, and
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
+    <item>
+      <title>Version 1.0.2</title>
+      <pubDate>Thu, 21 May 2026 10:49:06 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Fixed certificate-import notifications: after a successful import, AlfaSign now reliably shows a macOS notification. On first use, macOS asks once for permission to display notifications.</p>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.0.2/AlfaSign-1.0.2.zip" sparkle:edSignature="Z5I8d3pu5xabkNZibpBYlkCd5ISI7tMpXrCyXJpd7XFFzD6brcL+Fy/sESrLwn1gyQBt38SLcNiJw3SrGsPpAA==" length="1514589" type="application/octet-stream" />
+    </item>
   to GitHub Pages (https://alfatrust.github.io/macos-versions/appcast.xml),
   which is the feed the installed app polls (SUFeedURL in project.yml).
 
@@ -18,6 +29,17 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.0.2</title>
+      <pubDate>Thu, 21 May 2026 10:49:06 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Fixed certificate-import notifications: after a successful import, AlfaSign now reliably shows a macOS notification. On first use, macOS asks once for permission to display notifications.</p>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.0.2/AlfaSign-1.0.2.zip" sparkle:edSignature="Z5I8d3pu5xabkNZibpBYlkCd5ISI7tMpXrCyXJpd7XFFzD6brcL+Fy/sESrLwn1gyQBt38SLcNiJw3SrGsPpAA==" length="1514589" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.0.1</title>
       <pubDate>Thu, 21 May 2026 09:21:17 +0000</pubDate>
