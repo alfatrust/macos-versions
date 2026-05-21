@@ -1,63 +1,32 @@
 <?xml version="1.0" standalone="yes"?>
 <!--
-  appcast.xml — Sparkle feed for AlfaSign.
+  appcast.xml — Sparkle update feed for AlfaSign.
 
-  This file is the authoritative list of releases the installed app polls for
-  updates. The bundled Info.plist's SUFeedURL must serve THIS file (or a copy
-  of it) over HTTPS.
+  Do NOT edit <item> entries by hand. ./release.sh builds, notarizes, and
+  publishes each release: it appends a new <item> directly below the
+  @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
+  to GitHub Pages (https://alfatrust.github.io/macos-versions/appcast.xml),
+  which is the feed the installed app polls (SUFeedURL in project.yml).
 
-  Release flow (per version):
-
-    1. Bump CFBundleShortVersionString and CFBundleVersion in project.yml,
-       regenerate the Xcode project, build a Release configuration:
-           xcodegen generate
-           ./build.sh Release
-    2. Codesign (already in build.sh) and notarize the .app, then zip it:
-           ditto -c -k --keepParent dist/AlfaSign.app AlfaSign-X.Y.Z.zip
-    3. Generate the EdDSA signature of the zip with the private key
-       (stays off-repo, on the release machine):
-           sign_update AlfaSign-X.Y.Z.zip
-       Output is a sparkle:edSignature="..." length="..." pair — paste into
-       the new <item> below.
-    4. Upload the .zip to wherever SUFeedURL's host serves files from, then
-       publish this file with the new <item> at the top of <channel>.
-
-  Initial setup — generate the EdDSA key pair once:
-      generate_keys                 # writes private key to Keychain
-      generate_keys -p              # prints the public key
-  Put the public key in project.yml's SUPublicEDKey (replaces the placeholder).
-  Both tools ship with the Sparkle release zip from
-  https://github.com/sparkle-project/Sparkle/releases (bin/ directory).
+  An empty channel (no <item>s) is a valid feed — the app simply sees
+  "no update available".
 -->
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>AlfaSign</title>
-    <link>https://ca.alfasign.ro/appcast.xml</link>
+    <link>https://alfatrust.github.io/macos-versions/appcast.xml</link>
     <description>AlfaSign KSP updates</description>
     <language>en</language>
-
-    <!--
-    Template — copy this <item> per release and fill in the fields.
-
+    <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
     <item>
-      <title>Version 1.1.0</title>
-      <pubDate>Mon, 02 Jun 2025 12:00:00 +0000</pubDate>
+      <title>Version 1.0.1</title>
+      <pubDate>Thu, 21 May 2026 09:21:17 +0000</pubDate>
       <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-        <ul>
-          <li>Release notes line 1</li>
-          <li>Release notes line 2</li>
-        </ul>
+<p>Maintenance and stability improvements.</p>
       ]]></description>
-      <enclosure
-        url="https://ca.alfasign.ro/releases/AlfaSign-1.1.0.zip"
-        sparkle:edSignature="REPLACE_WITH_SIGN_UPDATE_OUTPUT"
-        length="REPLACE_WITH_BYTES"
-        type="application/octet-stream" />
-    </item>
-    -->
-
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.0.1/AlfaSign-1.0.1.zip" sparkle:edSignature="Oj5AvRsdTEgMpXX3iIZqzTM6s3GNFYmDnqYKxQelG74u6JNAY317GIl5gkl33q7jBCgH1mEx+e5Cg/nkSXpICQ==" length="1511731" type="application/octet-stream" />
   </channel>
 </rss>
