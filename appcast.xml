@@ -6,6 +6,27 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.1.1</title>
+      <pubDate>Thu, 21 May 2026 13:54:55 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Fereastră de bun venit:</strong> la pornire, o fereastră nouă arată unde se află AlfaSign în bara de meniu, cu o ilustrație a pictogramei evidențiate — utilă pentru utilizatorii care nu observă pictograma. Poate fi dezactivată cu „Nu mai afișa această fereastră".</li>
+  <li><strong>Detalii certificat:</strong> un nou element de meniu „Detalii certificat…" deschide o fereastră cu subiectul, emitentul, valabilitatea, cheia publică și amprenta certificatului. Meniul afișează acum și data de expirare.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Welcome window:</strong> on launch, a new window shows where AlfaSign lives in the menu bar, with an illustration of the highlighted icon — helpful for users who don't notice it. It can be turned off with "Don't show this again".</li>
+  <li><strong>Certificate details:</strong> a new "Certificate details…" menu item opens a window with the certificate's subject, issuer, validity, public key, and fingerprint. The menu now also shows the expiry date.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.1.1/AlfaSign-1.1.1.zip" sparkle:edSignature="Ww4N5urY80XrCg/+R0Ru8QmJeFImjcSjW1GU8vpoit2ZIst9QWmO0JCDx2m7zEvGBmlSWR7vScvND9xA4MHjBQ==" length="1587661" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.1.0</title>
       <pubDate>Thu, 21 May 2026 12:18:56 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
@@ -52,6 +73,27 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.1.1</title>
+      <pubDate>Thu, 21 May 2026 13:54:55 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Fereastră de bun venit:</strong> la pornire, o fereastră nouă arată unde se află AlfaSign în bara de meniu, cu o ilustrație a pictogramei evidențiate — utilă pentru utilizatorii care nu observă pictograma. Poate fi dezactivată cu „Nu mai afișa această fereastră".</li>
+  <li><strong>Detalii certificat:</strong> un nou element de meniu „Detalii certificat…" deschide o fereastră cu subiectul, emitentul, valabilitatea, cheia publică și amprenta certificatului. Meniul afișează acum și data de expirare.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Welcome window:</strong> on launch, a new window shows where AlfaSign lives in the menu bar, with an illustration of the highlighted icon — helpful for users who don't notice it. It can be turned off with "Don't show this again".</li>
+  <li><strong>Certificate details:</strong> a new "Certificate details…" menu item opens a window with the certificate's subject, issuer, validity, public key, and fingerprint. The menu now also shows the expiry date.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.1.1/AlfaSign-1.1.1.zip" sparkle:edSignature="Ww4N5urY80XrCg/+R0Ru8QmJeFImjcSjW1GU8vpoit2ZIst9QWmO0JCDx2m7zEvGBmlSWR7vScvND9xA4MHjBQ==" length="1587661" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.1.0</title>
       <pubDate>Thu, 21 May 2026 12:18:56 +0000</pubDate>
