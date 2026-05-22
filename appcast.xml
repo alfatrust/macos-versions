@@ -6,6 +6,25 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.1.2</title>
+      <pubDate>Fri, 22 May 2026 05:46:02 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Deschiderea meniului:</strong> redeschiderea aplicației AlfaSign cât timp rulează deja (dublu-clic în Finder) deschide acum meniul din bara de meniu. Anterior, redeschiderea nu avea niciun efect vizibil, deoarece aplicația nu are pictogramă în Dock.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Menu shortcut:</strong> reopening AlfaSign while it is already running (double-click in Finder) now opens the menu-bar menu. Previously, reopening had no visible effect because the app has no Dock icon.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.1.2/AlfaSign-1.1.2.zip" sparkle:edSignature="2ujsKqTmHlMDfIDa8bpa21In+hbMncKOAKdT3gHXgWQ1ywK4ckFG97o7HsFD5PuQzmoh5wQY810v0m/OerkyCQ==" length="1588892" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.1.1</title>
       <pubDate>Thu, 21 May 2026 13:54:55 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
@@ -73,6 +92,25 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.1.2</title>
+      <pubDate>Fri, 22 May 2026 05:46:02 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Deschiderea meniului:</strong> redeschiderea aplicației AlfaSign cât timp rulează deja (dublu-clic în Finder) deschide acum meniul din bara de meniu. Anterior, redeschiderea nu avea niciun efect vizibil, deoarece aplicația nu are pictogramă în Dock.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Menu shortcut:</strong> reopening AlfaSign while it is already running (double-click in Finder) now opens the menu-bar menu. Previously, reopening had no visible effect because the app has no Dock icon.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.1.2/AlfaSign-1.1.2.zip" sparkle:edSignature="2ujsKqTmHlMDfIDa8bpa21In+hbMncKOAKdT3gHXgWQ1ywK4ckFG97o7HsFD5PuQzmoh5wQY810v0m/OerkyCQ==" length="1588892" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.1.1</title>
       <pubDate>Thu, 21 May 2026 13:54:55 +0000</pubDate>
