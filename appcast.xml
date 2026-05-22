@@ -6,6 +6,27 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.1.3</title>
+      <pubDate>Fri, 22 May 2026 10:15:20 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Pornire la autentificare:</strong> o opțiune nouă „Pornește la autentificare" în meniul din bara de meniu — și o bifă în fereastra de bun venit — controlează dacă AlfaSign pornește automat la autentificare. Anterior pornea întotdeauna automat; acum alegerea îți aparține.</li>
+  <li><strong>Mesaje de eroare OTP:</strong> o formulare suplimentară a erorii de OTP returnată de server este acum recunoscută corect și afișată ca „cod OTP incorect", în loc de o eroare generică.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Start at login:</strong> a new "Start at login" option in the menu-bar menu — and a checkbox in the welcome window — controls whether AlfaSign starts automatically when you log in. Previously it always started automatically; now the choice is yours.</li>
+  <li><strong>OTP error messages:</strong> an additional wording of the server's OTP error is now recognized correctly and shown as "invalid OTP code" instead of a generic error.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.1.3/AlfaSign-1.1.3.zip" sparkle:edSignature="HmGQfQrGuJU2TVPb/EaO+kb6uL1tkhn0BARS11kyVpek6+pgvRYbIUsnOUbsHmUWGpCseO7PV42lYDBuJSAUAA==" length="1593419" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.1.2</title>
       <pubDate>Fri, 22 May 2026 05:46:02 +0000</pubDate>
       <sparkle:version>6</sparkle:version>
@@ -92,6 +113,27 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.1.3</title>
+      <pubDate>Fri, 22 May 2026 10:15:20 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Pornire la autentificare:</strong> o opțiune nouă „Pornește la autentificare" în meniul din bara de meniu — și o bifă în fereastra de bun venit — controlează dacă AlfaSign pornește automat la autentificare. Anterior pornea întotdeauna automat; acum alegerea îți aparține.</li>
+  <li><strong>Mesaje de eroare OTP:</strong> o formulare suplimentară a erorii de OTP returnată de server este acum recunoscută corect și afișată ca „cod OTP incorect", în loc de o eroare generică.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Start at login:</strong> a new "Start at login" option in the menu-bar menu — and a checkbox in the welcome window — controls whether AlfaSign starts automatically when you log in. Previously it always started automatically; now the choice is yours.</li>
+  <li><strong>OTP error messages:</strong> an additional wording of the server's OTP error is now recognized correctly and shown as "invalid OTP code" instead of a generic error.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.1.3/AlfaSign-1.1.3.zip" sparkle:edSignature="HmGQfQrGuJU2TVPb/EaO+kb6uL1tkhn0BARS11kyVpek6+pgvRYbIUsnOUbsHmUWGpCseO7PV42lYDBuJSAUAA==" length="1593419" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.1.2</title>
       <pubDate>Fri, 22 May 2026 05:46:02 +0000</pubDate>
