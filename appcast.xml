@@ -6,6 +6,25 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.2.1</title>
+      <pubDate>Mon, 25 May 2026 08:01:27 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Pornire fiabilă după actualizările Sparkle:</strong> când macOS amână validarea LWCR-ului pentru noul binar după o actualizare, bootstrap-ul nu mai forțează re-înregistrarea agentului (care invalida din nou cache-ul BTM și pornea o nouă cursă) — așteaptă pur și simplu ca launchd să finalizeze încercarea automată, ceea ce se întâmplă în 10–30 de secunde. Anterior, helper-ul putea rămâne nepornit până la o pornire manuală.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Reliable startup after Sparkle updates:</strong> when macOS delays validating the new binary's LWCR after an update, the bootstrap no longer forces an agent re-registration (which would invalidate BTM's cache again and restart the race) — it simply waits for launchd's own retry, which lands within 10–30 seconds. Previously the helper could stay unstarted until manually relaunched.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.1/AlfaSign-1.2.1.zip" sparkle:edSignature="/bBlIQ7fk71E/ePVAsfsiiAo27XBlQ+jDhkqeAFmHXEU9VyuCg2Wh7DM3CVQvTlcYE4mxTEeKFfoUhYKy/cqBw==" length="1598216" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.0</title>
       <pubDate>Mon, 25 May 2026 07:44:19 +0000</pubDate>
       <sparkle:version>8</sparkle:version>
@@ -136,6 +155,25 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.2.1</title>
+      <pubDate>Mon, 25 May 2026 08:01:27 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Pornire fiabilă după actualizările Sparkle:</strong> când macOS amână validarea LWCR-ului pentru noul binar după o actualizare, bootstrap-ul nu mai forțează re-înregistrarea agentului (care invalida din nou cache-ul BTM și pornea o nouă cursă) — așteaptă pur și simplu ca launchd să finalizeze încercarea automată, ceea ce se întâmplă în 10–30 de secunde. Anterior, helper-ul putea rămâne nepornit până la o pornire manuală.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Reliable startup after Sparkle updates:</strong> when macOS delays validating the new binary's LWCR after an update, the bootstrap no longer forces an agent re-registration (which would invalidate BTM's cache again and restart the race) — it simply waits for launchd's own retry, which lands within 10–30 seconds. Previously the helper could stay unstarted until manually relaunched.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.1/AlfaSign-1.2.1.zip" sparkle:edSignature="/bBlIQ7fk71E/ePVAsfsiiAo27XBlQ+jDhkqeAFmHXEU9VyuCg2Wh7DM3CVQvTlcYE4mxTEeKFfoUhYKy/cqBw==" length="1598216" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.2.0</title>
       <pubDate>Mon, 25 May 2026 07:44:19 +0000</pubDate>
