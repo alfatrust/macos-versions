@@ -6,6 +6,25 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.2.2</title>
+      <pubDate>Mon, 25 May 2026 08:10:13 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Tranziție mai curată la actualizările Sparkle:</strong> chiar înainte ca Sparkle să înlocuiască bundle-ul, AlfaSign dezînregistrează acum agentul launchd, astfel încât BTM-ul scoate din cache constrângerea de lansare a binarului vechi înainte ca cel nou să ajungă pe disc. Astfel, prima pornire după o actualizare nu se mai izbește de un LWCR învechit, iar icoana din bara de meniu apare aproape imediat după relansare.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Cleaner Sparkle update handover:</strong> just before Sparkle replaces the bundle, AlfaSign now unregisters its launchd agent, so BTM evicts the old binary's launch constraint from its cache before the new binary lands on disk. The first spawn after an update no longer collides with a stale LWCR, and the menu-bar icon appears almost immediately after relaunch.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.2/AlfaSign-1.2.2.zip" sparkle:edSignature="//Ansn4KN018JE/dW4yDJEuca9rlOXpzCz1X9HudaAKK2VCXicCFrtTxjidQ1iKsAazy4S8xQuTJlYeM0x8ODA==" length="1601085" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.1</title>
       <pubDate>Mon, 25 May 2026 08:01:27 +0000</pubDate>
       <sparkle:version>9</sparkle:version>
@@ -155,6 +174,25 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.2.2</title>
+      <pubDate>Mon, 25 May 2026 08:10:13 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Tranziție mai curată la actualizările Sparkle:</strong> chiar înainte ca Sparkle să înlocuiască bundle-ul, AlfaSign dezînregistrează acum agentul launchd, astfel încât BTM-ul scoate din cache constrângerea de lansare a binarului vechi înainte ca cel nou să ajungă pe disc. Astfel, prima pornire după o actualizare nu se mai izbește de un LWCR învechit, iar icoana din bara de meniu apare aproape imediat după relansare.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Cleaner Sparkle update handover:</strong> just before Sparkle replaces the bundle, AlfaSign now unregisters its launchd agent, so BTM evicts the old binary's launch constraint from its cache before the new binary lands on disk. The first spawn after an update no longer collides with a stale LWCR, and the menu-bar icon appears almost immediately after relaunch.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.2/AlfaSign-1.2.2.zip" sparkle:edSignature="//Ansn4KN018JE/dW4yDJEuca9rlOXpzCz1X9HudaAKK2VCXicCFrtTxjidQ1iKsAazy4S8xQuTJlYeM0x8ODA==" length="1601085" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.2.1</title>
       <pubDate>Mon, 25 May 2026 08:01:27 +0000</pubDate>
