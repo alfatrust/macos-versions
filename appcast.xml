@@ -6,6 +6,27 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.2.3</title>
+      <pubDate>Tue, 26 May 2026 07:07:29 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Buton de vizualizare PIN:</strong> în ferestrele de import certificat și de semnare apare acum o iconiță ochi lângă câmpul PIN, dar numai când utilizatorul introduce PIN-ul manual. Apăsând iconița se comută între câmp mascat și câmp vizibil, pentru a verifica ce s-a tastat. Butonul rămâne ascuns când credențialele sunt precompletate din Keychain, pentru a nu expune accidental parola memorată.</li>
+  <li><strong>Comenzi rapide de editare (Cmd+C/V/A/Z/X):</strong> în aplicațiile de tip accesoriu (fără iconiță în Dock), AppKit nu instalează un meniu implicit — comenzile de editare erau ignorate în tăcere. AlfaSign instalează acum propriul meniu minimal la pornire, astfel că scurtăturile de tastatură funcționează corect în toate câmpurile de text.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>PIN reveal toggle:</strong> an eye icon now appears next to the PIN field in both the certificate-import and signing windows, but only when the user is typing the PIN manually. Clicking it switches between a masked and a plain-text field so you can verify what was entered. The button stays hidden when credentials are auto-filled from the Keychain, to avoid accidentally exposing a stored password.</li>
+  <li><strong>Edit shortcuts (Cmd+C/V/A/Z/X):</strong> accessory-mode apps (no Dock icon) receive no default menu from AppKit — edit commands were silently dropped. AlfaSign now installs a minimal menu at launch so keyboard shortcuts work correctly in all text fields.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.3/AlfaSign-1.2.3.zip" sparkle:edSignature="uewdV/JJolBQiRc4eU76dbijBfICy8Xz01tIaYtuiaMSekGtD5I7RI2Y4AP8BTp29F2g2V9is39Ks+o5XBrGAg==" length="1610045" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.2</title>
       <pubDate>Mon, 25 May 2026 08:10:13 +0000</pubDate>
       <sparkle:version>10</sparkle:version>
@@ -174,6 +195,27 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.2.3</title>
+      <pubDate>Tue, 26 May 2026 07:07:29 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Buton de vizualizare PIN:</strong> în ferestrele de import certificat și de semnare apare acum o iconiță ochi lângă câmpul PIN, dar numai când utilizatorul introduce PIN-ul manual. Apăsând iconița se comută între câmp mascat și câmp vizibil, pentru a verifica ce s-a tastat. Butonul rămâne ascuns când credențialele sunt precompletate din Keychain, pentru a nu expune accidental parola memorată.</li>
+  <li><strong>Comenzi rapide de editare (Cmd+C/V/A/Z/X):</strong> în aplicațiile de tip accesoriu (fără iconiță în Dock), AppKit nu instalează un meniu implicit — comenzile de editare erau ignorate în tăcere. AlfaSign instalează acum propriul meniu minimal la pornire, astfel că scurtăturile de tastatură funcționează corect în toate câmpurile de text.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>PIN reveal toggle:</strong> an eye icon now appears next to the PIN field in both the certificate-import and signing windows, but only when the user is typing the PIN manually. Clicking it switches between a masked and a plain-text field so you can verify what was entered. The button stays hidden when credentials are auto-filled from the Keychain, to avoid accidentally exposing a stored password.</li>
+  <li><strong>Edit shortcuts (Cmd+C/V/A/Z/X):</strong> accessory-mode apps (no Dock icon) receive no default menu from AppKit — edit commands were silently dropped. AlfaSign now installs a minimal menu at launch so keyboard shortcuts work correctly in all text fields.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.3/AlfaSign-1.2.3.zip" sparkle:edSignature="uewdV/JJolBQiRc4eU76dbijBfICy8Xz01tIaYtuiaMSekGtD5I7RI2Y4AP8BTp29F2g2V9is39Ks+o5XBrGAg==" length="1610045" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.2.2</title>
       <pubDate>Mon, 25 May 2026 08:10:13 +0000</pubDate>
