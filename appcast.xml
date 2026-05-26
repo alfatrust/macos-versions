@@ -6,6 +6,25 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.2.5</title>
+      <pubDate>Tue, 26 May 2026 08:24:56 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Autorizare semnături cu Touch ID:</strong> când opțiunea „Ține-mă minte" este activată, utilizatorii cu Touch ID pot bifa acum și „Autorizează semnăturile cu Touch ID". La fiecare operație de semnare, aplicația va cere confirmarea amprentei în loc să afișeze câmpul de PIN — PIN-ul rămâne salvat în Keychain, deblocat automat după verificare biometrică. Ca și în cazul „Ține-mă minte", activarea opțiunii afișează un dialog de confirmare care explică efectul. Dacă Touch ID eșuează sau este anulat, câmpul de PIN apare automat pentru introducere manuală.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Touch ID signature authorization:</strong> when "Remember me" is enabled, users with Touch ID can now also check "Authorize signatures with Touch ID". Each signing operation will prompt for a fingerprint confirmation instead of showing the PIN field — the PIN remains stored in the Keychain and is unlocked automatically after biometric verification. As with "Remember me", enabling the option shows a confirmation dialog explaining the effect. If Touch ID fails or is cancelled, the PIN field appears automatically for manual entry.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.5/AlfaSign-1.2.5.zip" sparkle:edSignature="MTCAhqpKECyoAeoeeT2ansBM1KxW9gkzJfbgOLu6mjBg2MAtN44OG1Ke+6j9nW870MbyzD2v7K3bBgKZy3ouCQ==" length="1620995" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.4</title>
       <pubDate>Tue, 26 May 2026 07:49:16 +0000</pubDate>
       <sparkle:version>12</sparkle:version>
@@ -214,6 +233,25 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.2.5</title>
+      <pubDate>Tue, 26 May 2026 08:24:56 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Autorizare semnături cu Touch ID:</strong> când opțiunea „Ține-mă minte" este activată, utilizatorii cu Touch ID pot bifa acum și „Autorizează semnăturile cu Touch ID". La fiecare operație de semnare, aplicația va cere confirmarea amprentei în loc să afișeze câmpul de PIN — PIN-ul rămâne salvat în Keychain, deblocat automat după verificare biometrică. Ca și în cazul „Ține-mă minte", activarea opțiunii afișează un dialog de confirmare care explică efectul. Dacă Touch ID eșuează sau este anulat, câmpul de PIN apare automat pentru introducere manuală.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Touch ID signature authorization:</strong> when "Remember me" is enabled, users with Touch ID can now also check "Authorize signatures with Touch ID". Each signing operation will prompt for a fingerprint confirmation instead of showing the PIN field — the PIN remains stored in the Keychain and is unlocked automatically after biometric verification. As with "Remember me", enabling the option shows a confirmation dialog explaining the effect. If Touch ID fails or is cancelled, the PIN field appears automatically for manual entry.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.5/AlfaSign-1.2.5.zip" sparkle:edSignature="MTCAhqpKECyoAeoeeT2ansBM1KxW9gkzJfbgOLu6mjBg2MAtN44OG1Ke+6j9nW870MbyzD2v7K3bBgKZy3ouCQ==" length="1620995" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.2.4</title>
       <pubDate>Tue, 26 May 2026 07:49:16 +0000</pubDate>
