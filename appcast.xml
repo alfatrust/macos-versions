@@ -6,6 +6,25 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.2.4</title>
+      <pubDate>Tue, 26 May 2026 07:49:16 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Avertismente de securitate pentru opțiunile sensibile:</strong> bifarea opțiunii „Ține-mă minte" sau „Fără cod SMS o oră" afișează acum un dialog de confirmare care explică riscul înainte ca opțiunea să fie activată. Dacă utilizatorul anulează, bifa revine automat la starea debifată.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Security warnings for sensitive options:</strong> enabling the "Remember me" or "Skip OTP for one hour" checkboxes now shows a confirmation dialog explaining the associated risk before the option takes effect. Cancelling the dialog automatically reverts the checkbox to unchecked.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.4/AlfaSign-1.2.4.zip" sparkle:edSignature="7YbWrEWldpJ5zbZpP1zIKPNv9FkfzCAyXa+DgKpLDZxD7BGDTogotRyXbG8LsmK399z9AVdCi/L9e/A9w1J3Aw==" length="1612795" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.3</title>
       <pubDate>Tue, 26 May 2026 07:07:29 +0000</pubDate>
       <sparkle:version>11</sparkle:version>
@@ -195,6 +214,25 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.2.4</title>
+      <pubDate>Tue, 26 May 2026 07:49:16 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Avertismente de securitate pentru opțiunile sensibile:</strong> bifarea opțiunii „Ține-mă minte" sau „Fără cod SMS o oră" afișează acum un dialog de confirmare care explică riscul înainte ca opțiunea să fie activată. Dacă utilizatorul anulează, bifa revine automat la starea debifată.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Security warnings for sensitive options:</strong> enabling the "Remember me" or "Skip OTP for one hour" checkboxes now shows a confirmation dialog explaining the associated risk before the option takes effect. Cancelling the dialog automatically reverts the checkbox to unchecked.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.4/AlfaSign-1.2.4.zip" sparkle:edSignature="7YbWrEWldpJ5zbZpP1zIKPNv9FkfzCAyXa+DgKpLDZxD7BGDTogotRyXbG8LsmK399z9AVdCi/L9e/A9w1J3Aw==" length="1612795" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.2.3</title>
       <pubDate>Tue, 26 May 2026 07:07:29 +0000</pubDate>
