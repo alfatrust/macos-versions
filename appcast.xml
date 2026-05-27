@@ -6,6 +6,35 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.2.7</title>
+      <pubDate>Wed, 27 May 2026 07:45:28 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Istoric semnări:</strong> meniul din bara de stare are o opțiune nouă „Istoric semnări…" care deschide o fereastră cu toate operațiile recente — reușite, anulate sau eșuate — cu data, certificatul și rezultatul fiecăreia.</li>
+  <li><strong>Avertisment Apple Mail:</strong> dacă scrieți un mesaj semnat în Mail, semnătura va apărea invalidă pe Mac și iPhone (limitare a serverului AlfaSign — pe Windows rămâne validă). AlfaSign afișează acum o notificare la pornirea Mail și la fiecare cerere de semnare venită din Mail, ca să puteți debifa semnarea înainte de a continua.</li>
+  <li><strong>Detalii certificat extinse:</strong> fereastra „Informații certificat" afișează acum și adresele de email, numele alternative (SAN), utilizările de cheie, OCSP, emitenții CA și URL-urile listelor de revocare. Adresele de email apar și sub numele certificatului în meniul din bara de stare.</li>
+  <li><strong>Fereastră în prim-plan după Touch ID:</strong> după promptul Touch ID din panoul de semnare sau din fereastra de import, focusul revine acum corect pe fereastra AlfaSign — nu mai trebuie să o aduceți manual în față din Acrobat sau Finder.</li>
+  <li><strong>Curățare după crash sau opriri bruște:</strong> dacă sesiunea anterioară s-a încheiat brusc (crash, pierdere de curent, dezinstalare cu helper-ul oprit), certificatele rămase din Keychain sunt eliminate automat la următoarea pornire, iar PIN-ul „Ține-mă minte" este resetat din precauție.</li>
+  <li><strong>Eliminare completă a certificatului din Keychain:</strong> ștergerea certificatului din meniu elimină acum și copia rămasă în login keychain — nu mai apar certificate „orfane" în Keychain Access după dezinstalare.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Signing history:</strong> the menu-bar menu has a new "Signing history…" entry that opens a window listing every recent operation — signed, cancelled, or failed — with its timestamp, certificate, and outcome.</li>
+  <li><strong>Apple Mail warning:</strong> S/MIME signatures produced for Apple Mail show as invalid on Mac and iPhone (server-side limitation — they remain valid on Windows). AlfaSign now posts a notification when Mail launches and when a signing request arrives from Mail, so you can uncheck signing in the compose window before continuing.</li>
+  <li><strong>Expanded certificate details:</strong> the "Certificate information" window now also shows email addresses, Subject Alternative Names, Key Usage, Extended Key Usage, OCSP, CA Issuers, and CRL distribution URLs. Email addresses also appear under the certificate name in the menu-bar menu.</li>
+  <li><strong>Window focus after Touch ID:</strong> after the Touch ID prompt in the signing panel or the import window, focus now reliably returns to the AlfaSign window — no need to bring it forward manually from Acrobat or Finder.</li>
+  <li><strong>Cleanup after a crash or sudden shutdown:</strong> if the previous session ended abruptly (crash, power loss, uninstall while the helper was stopped), leftover certificates are now wiped on the next launch and the "Remember me" PIN is cleared as a precaution.</li>
+  <li><strong>Complete Keychain removal:</strong> removing the certificate from the menu now also deletes the stray copy that macOS leaves in the login keychain — no more "orphan" certificates lingering in Keychain Access after uninstall.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.7/AlfaSign-1.2.7.zip" sparkle:edSignature="iG6byh3866R2JCT29oehXrnii4J4lTknLu/XOEY66d13e8XyZxOGPe7c6wdwHONPQg2eP+N6x3Y4RTyO+alSCA==" length="1704193" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.6</title>
       <pubDate>Tue, 26 May 2026 10:41:02 +0000</pubDate>
       <sparkle:version>14</sparkle:version>
@@ -254,6 +283,35 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.2.7</title>
+      <pubDate>Wed, 27 May 2026 07:45:28 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Istoric semnări:</strong> meniul din bara de stare are o opțiune nouă „Istoric semnări…" care deschide o fereastră cu toate operațiile recente — reușite, anulate sau eșuate — cu data, certificatul și rezultatul fiecăreia.</li>
+  <li><strong>Avertisment Apple Mail:</strong> dacă scrieți un mesaj semnat în Mail, semnătura va apărea invalidă pe Mac și iPhone (limitare a serverului AlfaSign — pe Windows rămâne validă). AlfaSign afișează acum o notificare la pornirea Mail și la fiecare cerere de semnare venită din Mail, ca să puteți debifa semnarea înainte de a continua.</li>
+  <li><strong>Detalii certificat extinse:</strong> fereastra „Informații certificat" afișează acum și adresele de email, numele alternative (SAN), utilizările de cheie, OCSP, emitenții CA și URL-urile listelor de revocare. Adresele de email apar și sub numele certificatului în meniul din bara de stare.</li>
+  <li><strong>Fereastră în prim-plan după Touch ID:</strong> după promptul Touch ID din panoul de semnare sau din fereastra de import, focusul revine acum corect pe fereastra AlfaSign — nu mai trebuie să o aduceți manual în față din Acrobat sau Finder.</li>
+  <li><strong>Curățare după crash sau opriri bruște:</strong> dacă sesiunea anterioară s-a încheiat brusc (crash, pierdere de curent, dezinstalare cu helper-ul oprit), certificatele rămase din Keychain sunt eliminate automat la următoarea pornire, iar PIN-ul „Ține-mă minte" este resetat din precauție.</li>
+  <li><strong>Eliminare completă a certificatului din Keychain:</strong> ștergerea certificatului din meniu elimină acum și copia rămasă în login keychain — nu mai apar certificate „orfane" în Keychain Access după dezinstalare.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Signing history:</strong> the menu-bar menu has a new "Signing history…" entry that opens a window listing every recent operation — signed, cancelled, or failed — with its timestamp, certificate, and outcome.</li>
+  <li><strong>Apple Mail warning:</strong> S/MIME signatures produced for Apple Mail show as invalid on Mac and iPhone (server-side limitation — they remain valid on Windows). AlfaSign now posts a notification when Mail launches and when a signing request arrives from Mail, so you can uncheck signing in the compose window before continuing.</li>
+  <li><strong>Expanded certificate details:</strong> the "Certificate information" window now also shows email addresses, Subject Alternative Names, Key Usage, Extended Key Usage, OCSP, CA Issuers, and CRL distribution URLs. Email addresses also appear under the certificate name in the menu-bar menu.</li>
+  <li><strong>Window focus after Touch ID:</strong> after the Touch ID prompt in the signing panel or the import window, focus now reliably returns to the AlfaSign window — no need to bring it forward manually from Acrobat or Finder.</li>
+  <li><strong>Cleanup after a crash or sudden shutdown:</strong> if the previous session ended abruptly (crash, power loss, uninstall while the helper was stopped), leftover certificates are now wiped on the next launch and the "Remember me" PIN is cleared as a precaution.</li>
+  <li><strong>Complete Keychain removal:</strong> removing the certificate from the menu now also deletes the stray copy that macOS leaves in the login keychain — no more "orphan" certificates lingering in Keychain Access after uninstall.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.7/AlfaSign-1.2.7.zip" sparkle:edSignature="iG6byh3866R2JCT29oehXrnii4J4lTknLu/XOEY66d13e8XyZxOGPe7c6wdwHONPQg2eP+N6x3Y4RTyO+alSCA==" length="1704193" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.2.6</title>
       <pubDate>Tue, 26 May 2026 10:41:02 +0000</pubDate>
