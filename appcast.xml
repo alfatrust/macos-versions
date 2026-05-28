@@ -6,6 +6,29 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.2.8</title>
+      <pubDate>Thu, 28 May 2026 12:43:13 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.2.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Protejarea certificatelor CA la ștergere:</strong> eliminarea certificatului din meniu șterge acum doar certificatul de semnare al utilizatorului și păstrează certificatele CA (root și intermediar) în Keychain. Astfel lanțul de încredere rămâne intact, iar semnăturile existente continuă să se valideze.</li>
+  <li><strong>Resetarea OTP la eliminarea certificatului:</strong> fereastra „fără OTP timp de o oră" se dezarmează acum automat la ștergerea certificatului, la închiderea aplicației sau la logout — nu mai supraviețuiește peste re-adăugarea certificatului sau o repornire.</li>
+  <li><strong>Notificările Apple Mail eliminate:</strong> avertismentul afișat la pornirea Mail și la fiecare cerere de semnare a fost eliminat, fiind prea insistent.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>CA certificates protected on removal:</strong> removing the certificate from the menu now deletes only your signing certificate and keeps the CA certificates (root and intermediate) in the Keychain. The trust chain stays intact and existing signatures keep validating.</li>
+  <li><strong>OTP reset on certificate removal:</strong> the "no OTP for an hour" window is now cleared automatically when the certificate is removed, when the app shuts down, or on logout — it no longer survives re-adding the certificate or a restart.</li>
+  <li><strong>Apple Mail notifications removed:</strong> the warning shown when Mail launched and on every signing request has been removed, as it was too intrusive.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.8/AlfaSign-1.2.8.zip" sparkle:edSignature="vkDbI0A0j+l49AGMK9Rz4gQ5/FO2D8D1Zp6Bbmzbdr1Y5aU+LLeHFDT1RJGJVe20V73CgTqMFPWDz5czXJ0VBw==" length="1692154" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.7</title>
       <pubDate>Wed, 27 May 2026 07:45:28 +0000</pubDate>
       <sparkle:version>15</sparkle:version>
@@ -283,6 +306,29 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.2.8</title>
+      <pubDate>Thu, 28 May 2026 12:43:13 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.2.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Protejarea certificatelor CA la ștergere:</strong> eliminarea certificatului din meniu șterge acum doar certificatul de semnare al utilizatorului și păstrează certificatele CA (root și intermediar) în Keychain. Astfel lanțul de încredere rămâne intact, iar semnăturile existente continuă să se valideze.</li>
+  <li><strong>Resetarea OTP la eliminarea certificatului:</strong> fereastra „fără OTP timp de o oră" se dezarmează acum automat la ștergerea certificatului, la închiderea aplicației sau la logout — nu mai supraviețuiește peste re-adăugarea certificatului sau o repornire.</li>
+  <li><strong>Notificările Apple Mail eliminate:</strong> avertismentul afișat la pornirea Mail și la fiecare cerere de semnare a fost eliminat, fiind prea insistent.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>CA certificates protected on removal:</strong> removing the certificate from the menu now deletes only your signing certificate and keeps the CA certificates (root and intermediate) in the Keychain. The trust chain stays intact and existing signatures keep validating.</li>
+  <li><strong>OTP reset on certificate removal:</strong> the "no OTP for an hour" window is now cleared automatically when the certificate is removed, when the app shuts down, or on logout — it no longer survives re-adding the certificate or a restart.</li>
+  <li><strong>Apple Mail notifications removed:</strong> the warning shown when Mail launched and on every signing request has been removed, as it was too intrusive.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.8/AlfaSign-1.2.8.zip" sparkle:edSignature="vkDbI0A0j+l49AGMK9Rz4gQ5/FO2D8D1Zp6Bbmzbdr1Y5aU+LLeHFDT1RJGJVe20V73CgTqMFPWDz5czXJ0VBw==" length="1692154" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.2.7</title>
       <pubDate>Wed, 27 May 2026 07:45:28 +0000</pubDate>
