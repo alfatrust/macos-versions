@@ -6,6 +6,29 @@
   publishes each release: it appends a new <item> directly below the
   @RELEASES@ marker, commits, and pushes. GitLab CI then mirrors this file
     <item>
+      <title>Version 1.2.9</title>
+      <pubDate>Vin, 05 Iun 2026 08:08:01 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Istoric de semnare criptat per utilizator:</strong> jurnalul semnăturilor este acum criptat individual pentru fiecare utilizator, cu o cheie derivată din PIN-ul certificatului și legată de dispozitiv. Pe un Mac partajat, un utilizator nu mai poate vedea sau decripta istoricul altuia, iar un fișier copiat de pe dispozitiv este inutilizabil.</li>
+  <li><strong>O singură opțiune „Reține-mă":</strong> casetele „Reține-mă" și „Folosește Touch ID" au fost unificate într-o singură opțiune. Când Touch ID este disponibil, PIN-ul este salvat protejat biometric; altfel este salvat normal — fără alegeri suplimentare.</li>
+  <li><strong>Completare automată a codului SMS:</strong> câmpul pentru codul OTP acceptă acum completarea automată macOS (Security Code AutoFill) — codul primit în Mesaje este oferit ca sugestie de completare.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Per-user encrypted signing history:</strong> the signing log is now encrypted separately for each user, with a key derived from the certificate PIN and bound to the device. On a shared Mac one user can no longer see or decrypt another's history, and a file copied off the device is useless.</li>
+  <li><strong>Single "Remember me" option:</strong> the "Remember me" and "Use Touch ID" checkboxes are now merged into one. When Touch ID is available the PIN is stored biometrically protected; otherwise it is stored normally — no extra choice to make.</li>
+  <li><strong>SMS code AutoFill:</strong> the OTP field now opts into macOS Security Code AutoFill — a code arriving in Messages is offered as a fill suggestion.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.9/AlfaSign-1.2.9.zip" sparkle:edSignature="x5U/B+IDCpGbhW0/gha0utf8Y0xClJ6stFAHKUPMrK6DgBhqmAqSzwFL7tQpsfLaZpVzOFsFiQEkJfFYG+O2Bg==" length="1985552" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.2.8</title>
       <pubDate>Thu, 28 May 2026 12:43:13 +0000</pubDate>
       <sparkle:version>16</sparkle:version>
@@ -306,6 +329,29 @@
     <description>AlfaSign KSP updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.2.9</title>
+      <pubDate>Vin, 05 Iun 2026 08:08:01 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<ul>
+  <li><strong>Istoric de semnare criptat per utilizator:</strong> jurnalul semnăturilor este acum criptat individual pentru fiecare utilizator, cu o cheie derivată din PIN-ul certificatului și legată de dispozitiv. Pe un Mac partajat, un utilizator nu mai poate vedea sau decripta istoricul altuia, iar un fișier copiat de pe dispozitiv este inutilizabil.</li>
+  <li><strong>O singură opțiune „Reține-mă":</strong> casetele „Reține-mă" și „Folosește Touch ID" au fost unificate într-o singură opțiune. Când Touch ID este disponibil, PIN-ul este salvat protejat biometric; altfel este salvat normal — fără alegeri suplimentare.</li>
+  <li><strong>Completare automată a codului SMS:</strong> câmpul pentru codul OTP acceptă acum completarea automată macOS (Security Code AutoFill) — codul primit în Mesaje este oferit ca sugestie de completare.</li>
+</ul>
+
+<h3>English</h3>
+<ul>
+  <li><strong>Per-user encrypted signing history:</strong> the signing log is now encrypted separately for each user, with a key derived from the certificate PIN and bound to the device. On a shared Mac one user can no longer see or decrypt another's history, and a file copied off the device is useless.</li>
+  <li><strong>Single "Remember me" option:</strong> the "Remember me" and "Use Touch ID" checkboxes are now merged into one. When Touch ID is available the PIN is stored biometrically protected; otherwise it is stored normally — no extra choice to make.</li>
+  <li><strong>SMS code AutoFill:</strong> the OTP field now opts into macOS Security Code AutoFill — a code arriving in Messages is offered as a fill suggestion.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/macos-versions/releases/download/v1.2.9/AlfaSign-1.2.9.zip" sparkle:edSignature="x5U/B+IDCpGbhW0/gha0utf8Y0xClJ6stFAHKUPMrK6DgBhqmAqSzwFL7tQpsfLaZpVzOFsFiQEkJfFYG+O2Bg==" length="1985552" type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.2.8</title>
       <pubDate>Thu, 28 May 2026 12:43:13 +0000</pubDate>
